@@ -1,0 +1,25 @@
+{
+ "harness": "1.1",
+ "name": "Gastos del mes",
+ "prompt": "Un widget para controlar los gastos mensuales: cuánto me queda del presupuesto del ciclo, cuánto puedo gastar al día y apuntar gastos por categoría. Los pagos con Apple Pay entran solos desde la hoja de Google que rellena un atajo del iPhone. Blanco con los números en naranja, y alertas semanales y mensuales ligadas al presupuesto.",
+ "look": {
+  "level": 3,
+  "style": "Fuel tank",
+  "idea": "Cuánto te queda del presupuesto este ciclo",
+  "hero": "Dinero que queda, sobre una barra que se llena al gastar",
+  "archetype": "number",
+  "palette": "white ground, near-black ink, orange numbers and bars, red for alerts",
+  "type": "rounded, hero 28/34"
+ },
+ "hosts": [
+  "script.google.com",
+  "script.googleusercontent.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  { "kind": "clock", "origin": "inferred", "every": 1440 },
+  { "kind": "poll", "origin": "inferred", "minutes": 30 }
+ ]
+}
